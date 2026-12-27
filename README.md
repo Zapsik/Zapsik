@@ -1,3 +1,12 @@
+<p>
+  <picture>
+    <source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="mochi-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="mochi-dark-phone.svg">
+    <source media="(max-width: 500px)" srcset="mochi-light-phone.svg">
+    <img alt="Mochi, whose mood follows my commits" src="mochi-light.svg" width="830">
+  </picture>
+</p>
+
 # Hi, I'm Inna Zapselska 👋
 
 **Software QA Engineer | Web & Mobile (iOS / Android) Testing**
@@ -29,7 +38,6 @@ QA Engineer with 5+ years of experience testing web and mobile applications acro
 ## Experience highlights
 
 - **QA Tester (contract), Applause — client: Meta** — testing Meta smart glasses with an AI-powered voice assistant across Android and iOS
-- **QA Engineer (volunteering), YumYum LLC** — native iOS app with AI-powered features, payments, and accessibility testing
 - **Search Quality Rater (contract), RWS — client: Google** — evaluating search results and digital content against quality guidelines
 
 ## Portfolio
