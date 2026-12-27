@@ -6,6 +6,14 @@ QA Engineer with 5+ years of experience testing web and mobile applications acro
 
 *Minimize defects. Maximize user satisfaction.*
 
+## My Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zapsik/Zapsik/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zapsik/Zapsik/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Zapsik/Zapsik/output/pacman-contribution-graph.svg">
+</picture>
+
 ## What I do
 
 - Functional, regression, sanity, smoke, UAT, UI, and integration testing
