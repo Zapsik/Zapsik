@@ -38,6 +38,7 @@ QA Engineer with 5+ years of experience testing web and mobile applications acro
 ## Experience highlights
 
 - **QA Tester (contract), Applause — client: Meta** — testing Meta smart glasses with an AI-powered voice assistant across Android and iOS
+- **QA Engineer, YumYum LLC** — native iOS app with AI-powered features, payments, and accessibility testing
 - **Search Quality Rater (contract), RWS — client: Google** — evaluating search results and digital content against quality guidelines
 
 ## Portfolio
