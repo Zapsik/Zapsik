@@ -1,12 +1,3 @@
-<p>
-  <picture>
-    <source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="mochi-dark.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="mochi-dark-phone.svg">
-    <source media="(max-width: 500px)" srcset="mochi-light-phone.svg">
-    <img alt="Mochi, whose mood follows my commits" src="mochi-light.svg" width="830">
-  </picture>
-</p>
-
 # Hi, I'm Inna Zapselska 👋
 
 **Software QA Engineer | Web & Mobile (iOS / Android) Testing**
